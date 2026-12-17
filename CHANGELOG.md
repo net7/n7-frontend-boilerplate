@@ -9,6 +9,8 @@ For each commit add a description under the Unreleased section under the corresp
 
 ## [Unreleased]
 
+## [5.6.19] - 2026-12-17
+
 Muruca
 
 -   Timeline: map in the event page configurable through `mapLibOptions` in the timeline config (e.g. `layerUrl`, `layerOptions`, `attributionControl`)
@@ -1235,7 +1237,9 @@ A4V
 
 [v3.4.2]: https://github.com/net7/n7-frontend-boilerplate/compare/v3.4.1...v3.4.2
 
-[Unreleased]: https://github.com/net7/n7-frontend-boilerplate/compare/v5.6.18...HEAD
+[Unreleased]: https://github.com/net7/n7-frontend-boilerplate/compare/v5.6.19...HEAD
+
+[5.6.19]: https://github.com/net7/n7-frontend-boilerplate/compare/v5.6.1...v5.6.19
 
 [5.6.18]: https://github.com/net7/n7-frontend-boilerplate/compare/v5.6.1...v5.6.18
 
