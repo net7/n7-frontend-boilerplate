@@ -9,6 +9,10 @@ For each commit add a description under the Unreleased section under the corresp
 
 ## [Unreleased]
 
+Muruca
+
+-   Timeline: map in the event page configurable through `mapLibOptions` in the timeline config (e.g. `layerUrl`, `layerOptions`, `attributionControl`)
+
 ## [5.6.18] - 2026-11-04
 
 Muruca
