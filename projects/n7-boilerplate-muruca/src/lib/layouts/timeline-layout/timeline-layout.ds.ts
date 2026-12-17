@@ -107,6 +107,12 @@ export class MrTimelineLayoutDS extends LayoutDataSource {
     this.configId = payload.configId;
     this.pageConfig = this.configuration.get(this.configId) || {};
 
+    // opzioni della mappa nella pagina evento (es. layerUrl, layerOptions, attributionControl):
+    // si leggono da mapLibOptions della config della timeline; libOptions resta per vis-timeline
+    if (this.pageConfig.mapLibOptions) {
+      this.one('mr-map').updateOptions({ libOptions: this.pageConfig.mapLibOptions });
+    }
+
     const locale = this.localeService.getLocale();
 
     // update the timeline
